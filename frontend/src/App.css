@@ -1,0 +1,165 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Body */
+body {
+  background: #F1F5F9;
+  color: #1E293B;
+}
+
+/* Container */
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Add Button */
+.add-btn {
+  background: #2563EB;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #1D4ED8;
+}
+
+/* Card */
+.card {
+  background: #FFFFFF;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Text */
+.title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.amount {
+  color: #2563EB;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #64748B;
+  margin-top: 4px;
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 8px;
+  font-size: 13px;
+}
+
+/* Edit */
+.edit-btn {
+  background: #16A34A;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #15803D;
+}
+
+/* Delete */
+.delete-btn {
+  background: #DC2626;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #B91C1C;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+}
+
+/* Form */
+form {
+  background: #FFFFFF;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #E2E8F0;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #CBD5F5;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #2563EB;
+  outline: none;
+}
+
+/* Submit */
+.submit-btn {
+  background: #2563EB;
+  color: white;
+  width: 100%;
+  padding: 10px;
+}
+
+.submit-btn:hover {
+  background: #1D4ED8;
+}
+
+/* Empty */
+.empty {
+  text-align: center;
+  margin-top: 40px;
+  color: #64748B;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 40px;
+}
